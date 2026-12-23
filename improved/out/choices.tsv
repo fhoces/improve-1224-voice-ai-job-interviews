@@ -1,0 +1,21 @@
+choice	options	chosen	why	place in the paper
+Test of two proportions in the figures and Section 3.1	plain; with continuity correction	plain, switch figure_test	not stated; the plain test gives all five p-values printed on Figure A.3, the corrected one none (out/checks_printed.txt)	PDF pages 16 to 18 and 46
+Test of two proportions in Table B.4 and for the separation reasons	with continuity correction; plain	with correction, switch table_test	not stated; the corrected test gives the three p-values of Mode is Walk-in, the plain one gives one of three; only the corrected one can give the 0.95 of the separation reasons	PDF pages 18 and 56
+End of one, two, three and four months	30, 60, 90 and 120 days	30, 60, 90 and 120 days	the panels of Figure 1 are titled 30-day to 120-day retention	PDF page 17
+A worker whose last day is day 30	still employed after one month; not	still employed, switch month	not stated	PDF page 17
+Day from which employment is counted	start of the job; end of the training	start_date of the file	the paper counts from the start; it also says that a start means the training was passed	PDF pages 14 and 16
+Sample of the columns for those who accepted	applications with an accepted offer on record; also those who started without one	accepted offer on record	the counts read off the figures show 47 AI and 6 human starters who are not among those who accepted	PDF pages 17 and 46
+Week	calendar weeks, Monday to Sunday; blocks of seven days from 7 March	calendar weeks, switch week	the text says only the week in which the application was received	PDF page 18
+Fixed effect of the place	the 26 application sites; the 19 cities	sites, switch site	the note of Table B.5 says application site, the text says the city of the application site	PDF pages 18 and 57
+Engagement score of walk-in applicants	0; 0 and an indicator	0 when the file holds none, switch walkin_score	no score is calculated for them (PDF page 10), yet they must be in the columns with controls: 52,367 is more than the 39,761 remote applications. Table B.4 implies an average slightly below 0 for them, so the authors file may hold values	PDF pages 10, 56 and 57
+Applications with another missing control	left out; kept with an indicator	left out, and counted by control	the number of observations falls from 53,660 to 52,367; the reason is not printed. A companion paper (Delecourt, Henkel and Jabarian, 21 December 2026) says gender is missing for 145 of the 53,660 (53,515 have it)	PDF page 57
+Repeated applicants	an indicator of the file; computed from the file	an indicator of the file	the paper looks at all applications from six months before the experiment, which the experiment file does not hold; the note of Table B.5 says instead that the applicant applied before	PDF pages 18 and 57
+Sources of application	all categories recorded; three groups	all categories recorded	the text says referral, online job posting, etc.	PDF page 18
+Clustered errors	factor G/(G-1) x (N-1)/(N-K), K with or without the effects nested in the clusters	that factor, K with every coefficient	not stated; the difference is about one in a thousand here	PDF page 57
+Clusters in the check of the printed numbers	one per application; one per applicant	one per application, in printed_checks.py only	the counts read off the figures do not say who applied twice; run.py clusters by applicant as the paper does	PDF page 57
+Jobs that ended with no reason on record	left out of the separation reasons; counted as a third group	left out, and counted in run.txt	not stated	PDF page 18
+p-values behind the stars	t with G-1 degrees of freedom; normal	t with G-1	not stated	PDF page 57
+t-test of the engagement score	unequal variances; equal variances	unequal variances	not stated	PDF page 56
+Workers of Table 1	the two groups drawn at random; also those who chose an interviewer	the two groups drawn at random	the text compares workers hired in the two conditions; the note says AI-led and human-led interviews	PDF pages 19 and 20
+Tenure in Table 1	months; other	one effect per value of tenure_month	the table says month and tenure effects	PDF page 20
+Match rule of the main output	both shares within 4 percent and the first higher; the difference	both shares within 4 percent and the first higher	the rule of the census project	PDF page 16

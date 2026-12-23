@@ -1,0 +1,38 @@
+place,outcome,item,printed,pdf_page
+Figure 1,offer,share ai,0.0973,16
+Figure 1,offer,share human,0.0870,16
+Figure 1,offer,gap,0.0103,16
+Figure 1,started,share ai,0.0671,16
+Figure 1,started,share human,0.0565,16
+Figure 1,employed_30,share ai,0.0589,16
+Figure 1,employed_30,share human,0.0498,16
+Figure 1,employed_30,gap,0.0091,16
+Figure 1,offer,ratio,1.12,16
+Figure 1,employed_30,ratio,1.18,16
+Figure 1,employed_60,ratio,1.19,17
+Figure 1,employed_90,ratio,1.18,17
+Figure 1,employed_120,ratio,1.19,17
+Section 3.1,accepted,share ai,0.0899,17
+Section 3.1,accepted,share human,0.0814,17
+Figure A.3,started,share ai,0.7336,17
+Figure A.3,started,share human,0.6884,17
+Figure A.3,started,p,0.0033,46
+Figure A.3,employed_30,share ai,0.6432,17
+Figure A.3,employed_30,share human,0.6060,17
+Figure A.3,employed_30,p,0.025,46
+Figure A.3,employed_30,ratio,1.0614,18
+Figure A.3,employed_60,share ai,0.5993,18
+Figure A.3,employed_60,share human,0.5634,18
+Figure A.3,employed_60,p,0.034,46
+Figure A.3,employed_60,ratio,1.0637,18
+Figure A.3,employed_90,share ai,0.5696,18
+Figure A.3,employed_90,share human,0.5371,18
+Figure A.3,employed_90,p,0.057,46
+Figure A.3,employed_90,ratio,1.0605,18
+Figure A.3,employed_120,share ai,0.5660,18
+Figure A.3,employed_120,share human,0.5326,18
+Figure A.3,employed_120,p,0.050,46
+Figure A.3,employed_120,ratio,1.0627,18
+Section 3.2,voluntary,share ai,0.5881,18
+Section 3.2,voluntary,share human,0.5825,18
+Section 3.2,voluntary,p,0.95,18

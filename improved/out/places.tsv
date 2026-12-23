@@ -1,0 +1,14 @@
+place	date	result
+AEA RCT Registry, trial 15385, https://www.socialscienceregistry.org/trials/15385	2026-12-23	"answered; ""Is public data available?"" No; ""Program Files"" empty; two versions of the analysis plan (7 and 25 March 2025), no code or data"
+DataCite (Harvard Dataverse, openICPSR, Zenodo, Dryad, figshare)	2026-12-23	no candidate
+Zenodo, by title and by author	2026-12-23	0 and 0
+GitHub, three repository searches	2026-12-23	0
+GitHub, accounts of both authors and the first author's lab (brianjabarian, looni-lab, luca-henkel)	2026-12-23	websites and other studies, nothing on this one
+Hugging Face, datasets	2026-12-23	0
+First author's page, https://brianjabarian.org	2026-12-23	the paper only
+Second author's page, https://luca-henkel.github.io	2026-12-23	the paper only, in a version of 19 December 2026, with no statement on code or data
+Companion paper on gender gaps, https://luca-henkel.github.io/papers/InterviewAI_gender.pdf	2026-12-23	no code or data
+arXiv 2607.28222	2026-12-23	version 2 is the latest; the source holds text, tables and figures, no code
+OSF	2026-12-23	not asked: it refuses scripts
+CESifo, Harvard Dataverse	2026-12-22	refused the script
+SSRN	2026-12-23	not opened

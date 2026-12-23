@@ -1,0 +1,10 @@
+__pycache__/
+*.pdf
+*.zip
+*.tgz
+*.tar.gz
+improved/arxiv_source/
+improved/inputs/printed_values.csv
+improved/applications.csv
+improved/performance.csv
+improved/result/

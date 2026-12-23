@@ -1,0 +1,113 @@
+85 agree, 3 differ
+
+Figure 1: applicants read off the figure, AI and human, of (40103, 13557): {'offer': (3904, 1179), 'started': (2691, 766), 'employed_30': (2363, 675), 'employed_60': (2205, 628), 'employed_90': (2097, 599), 'employed_120': (2084, 594)}; the farthest reading is 0.10 from a whole number
+Figure A.3: applicants read off the figure, AI and human, of (3604, 1104): {'started': (2644, 760), 'employed_30': (2318, 669), 'employed_60': (2160, 622), 'employed_90': (2053, 593), 'employed_120': (2040, 588)}; the farthest reading is 0.02 from a whole number
+
+agrees   offer, AI, number read off Figure 1: 3904.00 against 3904 printed (text, PDF page 16)
+agrees   offer, human, number read off Figure 1: 1179.00 against 1179 printed (text, PDF page 16)
+agrees   started, AI, number read off Figure 1: 2691.00 against 2691 printed (text, PDF page 16)
+agrees   started, human, number read off Figure 1: 766.00 against 766 printed (text, PDF page 16)
+agrees   employed_30, AI, number read off Figure 1: 2363.00 against 2363 printed (text, PDF page 16)
+agrees   employed_30, human, number read off Figure 1: 675.00 against 675 printed (text, PDF page 16)
+
+agrees   Figure 1, offer, share ai: 0.097349 against 0.0973 printed
+agrees   Figure 1, offer, share human: 0.086966 against 0.0870 printed
+DIFFERS  Figure 1, offer, gap: 0.010383 against 0.0103 printed
+agrees   Figure 1, offer, ratio: 1.1194 against 1.12 printed
+agrees   Table B.5, offer, no controls, b: 0.010383 against 0.0104 printed
+agrees   Table B.5, offer, no controls, se: 0.002837 against 0.0028 printed
+agrees   Table B.5, offer, no controls, mean: 0.086966 against 0.0870 printed
+agrees   Table B.5, offer, no controls, r2: 0.000237 against 0.0002 printed
+agrees   Table B.5, offer, no controls, stars
+agrees   Figure 1, started, share ai: 0.067102 against 0.0671 printed
+agrees   Figure 1, started, share human: 0.056502 against 0.0565 printed
+agrees   Table B.5, started, no controls, b: 0.010600 against 0.0106 printed
+agrees   Table B.5, started, no controls, se: 0.002344 against 0.0023 printed
+agrees   Table B.5, started, no controls, mean: 0.056502 against 0.0565 printed
+agrees   Table B.5, started, no controls, r2: 0.000352 against 0.0004 printed
+agrees   Table B.5, started, no controls, stars
+agrees   Figure 1, employed_30, share ai: 0.058923 against 0.0589 printed
+agrees   Figure 1, employed_30, share human: 0.049790 against 0.0498 printed
+agrees   Figure 1, employed_30, gap: 0.009133 against 0.0091 printed
+agrees   Figure 1, employed_30, ratio: 1.1834 against 1.18 printed
+agrees   Table B.5, employed_30, no controls, b: 0.009133 against 0.0091 printed
+agrees   Table B.5, employed_30, no controls, se: 0.002207 against 0.0022 printed
+agrees   Table B.5, employed_30, no controls, mean: 0.049790 against 0.0498 printed
+agrees   Table B.5, employed_30, no controls, r2: 0.000295 against 0.0003 printed
+agrees   Table B.5, employed_30, no controls, stars
+agrees   Figure 1, employed_60, ratio: 1.1870 against 1.19 printed
+agrees   Table B.5, employed_60, no controls, b: 0.008660 against 0.0087 printed
+agrees   Table B.5, employed_60, no controls, se: 0.002134 against 0.0021 printed
+agrees   Table B.5, employed_60, no controls, mean: 0.046323 against 0.0463 printed
+agrees   Table B.5, employed_60, no controls, r2: 0.000283 against 0.0003 printed
+agrees   Table B.5, employed_60, no controls, stars
+agrees   Figure 1, employed_90, ratio: 1.1835 against 1.18 printed
+agrees   Table B.5, employed_90, no controls, b: 0.008107 against 0.0081 printed
+agrees   Table B.5, employed_90, no controls, se: 0.002086 against 0.0021 printed
+agrees   Table B.5, employed_90, no controls, mean: 0.044184 against 0.0442 printed
+agrees   Table B.5, employed_90, no controls, r2: 0.000260 against 0.0003 printed
+agrees   Table B.5, employed_90, no controls, stars
+agrees   Figure 1, employed_120, ratio: 1.1860 against 1.19 printed
+agrees   Table B.5, employed_120, no controls, b: 0.008151 against 0.0082 printed
+agrees   Table B.5, employed_120, no controls, se: 0.002078 against 0.0021 printed
+agrees   Table B.5, employed_120, no controls, mean: 0.043815 against 0.0438 printed
+agrees   Table B.5, employed_120, no controls, r2: 0.000265 against 0.0003 printed
+agrees   Table B.5, employed_120, no controls, stars
+agrees   Figure A.3, started, share ai: 0.733629 against 0.7336 printed
+agrees   Figure A.3, started, share human: 0.688406 against 0.6884 printed
+agrees   Table B.6, started, no controls, b: 0.045224 against 0.0452 printed
+agrees   Table B.6, started, no controls, se: 0.015768 against 0.0158 printed
+agrees   Table B.6, started, no controls, mean: 0.688406 against 0.6884 printed
+agrees   Table B.6, started, no controls, r2: 0.001833 against 0.0018 printed
+agrees   Table B.6, started, no controls, stars
+agrees   Figure A.3, employed_30, share ai: 0.643174 against 0.6432 printed
+agrees   Figure A.3, employed_30, share human: 0.605978 against 0.6060 printed
+agrees   Figure A.3, employed_30, ratio: 1.061382 against 1.0614 printed
+agrees   Table B.6, employed_30, no controls, b: 0.037196 against 0.0372 printed
+agrees   Table B.6, employed_30, no controls, se: 0.016735 against 0.0167 printed
+agrees   Table B.6, employed_30, no controls, mean: 0.605978 against 0.6060 printed
+agrees   Table B.6, employed_30, no controls, r2: 0.001071 against 0.0011 printed
+agrees   Table B.6, employed_30, no controls, stars
+agrees   Figure A.3, employed_60, share ai: 0.599334 against 0.5993 printed
+agrees   Figure A.3, employed_60, share human: 0.563406 against 0.5634 printed
+DIFFERS  Figure A.3, employed_60, ratio: 1.063770 against 1.0637 printed
+agrees   Table B.6, employed_60, no controls, b: 0.035928 against 0.0359 printed
+agrees   Table B.6, employed_60, no controls, se: 0.017016 against 0.0170 printed
+agrees   Table B.6, employed_60, no controls, mean: 0.563406 against 0.5634 printed
+agrees   Table B.6, employed_60, no controls, r2: 0.000959 against 0.0010 printed
+agrees   Table B.6, employed_60, no controls, stars
+agrees   Figure A.3, employed_90, share ai: 0.569645 against 0.5696 printed
+agrees   Figure A.3, employed_90, share human: 0.537138 against 0.5371 printed
+agrees   Figure A.3, employed_90, ratio: 1.060519 against 1.0605 printed
+agrees   Table B.6, employed_90, no controls, b: 0.032507 against 0.0325 printed
+agrees   Table B.6, employed_90, no controls, se: 0.017127 against 0.0171 printed
+agrees   Table B.6, employed_90, no controls, mean: 0.537138 against 0.5371 printed
+agrees   Table B.6, employed_90, no controls, r2: 0.000771 against 0.0008 printed
+agrees   Table B.6, employed_90, no controls, stars
+agrees   Figure A.3, employed_120, share ai: 0.566038 against 0.5660 printed
+agrees   Figure A.3, employed_120, share human: 0.532609 against 0.5326 printed
+DIFFERS  Figure A.3, employed_120, ratio: 1.062765 against 1.0627 printed
+agrees   Table B.6, employed_120, no controls, b: 0.033429 against 0.0334 printed
+agrees   Table B.6, employed_120, no controls, se: 0.017140 against 0.0171 printed
+agrees   Table B.6, employed_120, no controls, mean: 0.532609 against 0.5326 printed
+agrees   Table B.6, employed_120, no controls, r2: 0.000813 against 0.0008 printed
+agrees   Table B.6, employed_120, no controls, stars
+
+Which form of the test of two proportions gives the printed p-values (tested both ways, not counted below):
+  Figure A.3, started: plain 0.0033, with continuity correction 0.0037, printed 0.0033
+  Figure A.3, employed_30: plain 0.0247, with continuity correction 0.0271, printed 0.025
+  Figure A.3, employed_60: plain 0.0336, with continuity correction 0.0367, printed 0.034
+  Figure A.3, employed_90: plain 0.0568, with continuity correction 0.0615, printed 0.057
+  Figure A.3, employed_120: plain 0.0504, with continuity correction 0.0546, printed 0.050
+  Table B.4, Mode is Walk-in, human and ai: plain 0.4470, with correction 0.4538, printed 0.45
+  Table B.4, Mode is Walk-in, human and choice: plain 0.6509, with correction 0.6609, printed 0.66
+  Table B.4, Mode is Walk-in, ai and choice: plain 0.8374, with correction 0.8463, printed 0.85
+  Separation reasons, plain: 0 of 10585 pairs of sizes that fit the printed shares give the printed 0.95
+  Separation reasons, with correction: 91 of 10585 pairs of sizes that fit the printed shares give the printed 0.95
+
+Not a check, found on the way:
+  started in Figure 1 but not among those who accepted an offer in Figure A.3: 47 AI and 6 human
+  mean engagement score of walk-in applicants implied by Table B.4, human: -1.8 (no score is calculated for them, PDF page 10)
+  mean engagement score of walk-in applicants implied by Table B.4, ai: -0.8 (no score is calculated for them, PDF page 10)
+  mean engagement score of walk-in applicants implied by Table B.4, choice: -0.8 (no score is calculated for them, PDF page 10)
+  applications left out of the columns with controls: 1293 of 53660, and 133 of 4708

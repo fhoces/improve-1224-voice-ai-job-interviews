@@ -1,0 +1,54 @@
+52 passed, 0 failed, on made-up files
+
+passed  sample: dates and invited applicants
+passed  Figure 1: shares equal a second calculation, 30, 60, 90 and 120 days
+passed  Figure 1: p-values equal those of statsmodels
+passed  Figure 1: gap and ratio
+passed  Figure A.3: shares equal a second calculation, 30, 60, 90 and 120 days
+passed  Figure A.3: p-values equal those of statsmodels
+passed  Figure A.3: gap and ratio
+passed  share of applicants who accept
+passed  95 percent interval
+passed  proportion test, correction True, equals scipy
+passed  proportion test, correction False, equals scipy
+passed  correction never larger than the difference
+passed  Table B.5, offer: estimate, error, stars, mean, R2 and N equal statsmodels
+passed  Table B.5, started: estimate, error, stars, mean, R2 and N equal statsmodels
+passed  Table B.5, employed_30: estimate, error, stars, mean, R2 and N equal statsmodels
+passed  Table B.5, employed_60: estimate, error, stars, mean, R2 and N equal statsmodels
+passed  Table B.5, employed_90: estimate, error, stars, mean, R2 and N equal statsmodels
+passed  Table B.5, employed_120: estimate, error, stars, mean, R2 and N equal statsmodels
+passed  Table B.6, started: the same
+passed  Table B.6, employed_30: the same
+passed  Table B.6, employed_60: the same
+passed  Table B.6, employed_90: the same
+passed  Table B.6, employed_120: the same
+passed  stars at the three levels
+passed  p-value with few clusters equals statsmodels
+passed  Table B.4: means and p-values equal a second calculation
+passed  separation reasons
+passed  Table 1 equals statsmodels, Choice group left out
+passed  the planted effect on offers comes back
+passed  the planted effect on handle time comes back
+passed  no planted effect, none found
+passed  switches of the two tests
+passed  switches of site and week
+passed  switch of the walk-in score
+passed  switch of the end of a month
+passed  an unknown switch is refused
+passed  starts without an accepted offer are counted
+passed  workers not observed for 120 days are counted
+passed  missing controls are left out and counted
+passed  refused: a repeated application
+passed  refused: an unknown group
+passed  refused: an offer of 2
+passed  refused: a missing column
+passed  refused: an end before the start
+passed  refused: a missing applicant
+passed  refused: a reason for leaving without an end date
+passed  jobs that ended with no reason on record are counted
+passed  performance rows outside the two groups are counted
+passed  labels that hold a # change nothing
+passed  refused: a performance row with no client
+passed  verdict: the printed shares pass, no effect and a reversed effect fail
+passed  every printed value has a line in the results
