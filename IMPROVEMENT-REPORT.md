@@ -5,8 +5,8 @@
 | Study | Voice AI in Firms: A Natural Field Experiment on Automated Job Interviews |
 | Authors | Brian Jabarian and Luca Henkel, 2026 |
 | Version used | arXiv 2607.28222, version 2, September 2026, https://arxiv.org/abs/2607.28222v2 |
-| Census score before | 3 of 7: code and data not published; the data are a recruiting firm's records under a data-use agreement |
-| Census score after | 4 of 7, mark "our code": code now exists, and it cannot run without the firm's records |
+| Census score before | 2 of 6: code and data not published; the data are a recruiting firm's records under a data-use agreement |
+| Census score after | 3 of 6, mark "our code": code now exists, and it cannot run without the firm's records |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 4.84 dollars at API list prices: 3.27 for the searches, the code and its checks and 1.57 for the second check and this repository |
